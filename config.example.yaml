@@ -1,0 +1,34 @@
+poll_interval_seconds: 0
+message_delay_seconds: 2
+fetch_full_descriptions: false
+description_max_chars: 3500
+telegram_description_chars: 900
+max_post_age_days: 3
+rapidapi_key: ""
+indeed_poll_hours: 24
+notify_on_first_run: false
+send_startup_message: false
+apply_job_filters: true
+exclude_french_jobs: true
+require_entry_level_signal: false
+restrict_to_search_country: true
+use_role_catalog: true
+catalog_countries:
+  - Canada
+catalog_categories:
+  - Cybersecurity
+  - Cloud / Infrastructure
+  - IT Support
+max_titles_per_category: 0
+searches_per_scan: 0
+source_delay_seconds: 0
+search_delay_seconds: 2
+database_path: data/seen_jobs.db
+
+notifications:
+  telegram:
+    enabled: true
+    bot_token: "YOUR_BOT_TOKEN"
+    chat_id: "YOUR_CHAT_ID"
+  email:
+    enabled: false
