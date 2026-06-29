@@ -1,4 +1,4 @@
-# scarperole
+# ScrapeRole
 
 Live job board scanner that finds entry-level roles and sends new listings to Telegram.
 
